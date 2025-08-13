@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Country on Line</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/a2d9e6b4c0.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+        <h1><i class="fas fa-hat-cowboy"></i> Country on Line</h1>
+        <nav>
+            <a href="#start"><i class="fas fa-home"></i> Start</a>
+            <a href="#kurser"><i class="fas fa-book-open"></i> Kurser</a>
+            <a href="#schema"><i class="fas fa-calendar-alt"></i> Schema</a>
+            <a href="#danser"><i class="fas fa-music"></i> Danslista</a>
+            <a href="#kontakt"><i class="fas fa-envelope"></i> Kontakt</a>
+        </nav>
+    </header>
+
+    <section id="start" class="hero">
+        <h2>Välkommen till Country on Line</h2>
+        <p>Linedance för alla nivåer – från nybörjare till proffs!</p>
+        <a href="#kurser" class="btn">Se våra kurser</a>
+    </section>
+
+    <main>
+        <section id="kurser">
+            <h2><i class="fas fa-book-open"></i> Kurser</h2>
+            <p>Vi erbjuder kurser för nybörjare, fortsättning och avancerad nivå. Alla är välkomna!</p>
+        </section>
+
+        <section id="schema">
+            <h2><i class="fas fa-calendar-alt"></i> Schema</h2>
+            <table>
+                <tr><th>Dag</th><th>Tid</th><th>Kurs</th></tr>
+                <tr><td>Måndag</td><td>18:00</td><td>Nybörjare</td></tr>
+                <tr><td>Onsdag</td><td>19:00</td><td>Fortsättning</td></tr>
+            </table>
+        </section>
+
+        <section id="danser">
+            <h2><i class="fas fa-music"></i> Danslista</h2>
+            <ul>
+                <li>Electric Slide</li>
+                <li>Boot Scootin' Boogie</li>
+                <li>Good Time</li>
+            </ul>
+        </section>
+
+        <section id="kontakt">
+            <h2><i class="fas fa-envelope"></i> Kontakt</h2>
+            <form>
+                <label for="namn">Namn</label>
+                <input type="text" id="namn" name="namn" required>
+
+                <label for="email">E-post</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="meddelande">Meddelande</label>
+                <textarea id="meddelande" name="meddelande" rows="4" required></textarea>
+
+                <button type="submit">Skicka</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Country on Line</p>
+    </footer>
+</body>
+</html>
